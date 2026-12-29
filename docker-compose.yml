@@ -2,7 +2,7 @@ version: "3"
 
 services:
     yourmusic:
-        image: php:7.2-apache # remember to comment this line
+        image: php:8.3-apache # remember to comment this line
         build: .
         restart: unless-stopped
         ports:
